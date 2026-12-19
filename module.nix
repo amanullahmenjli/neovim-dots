@@ -17,6 +17,16 @@
       tree-sitter
       alejandra
       nixd
+
+      bash-language-server
+
+      fish-lsp
+
+      astro-language-server
+
+      biome
+
+      nodejs
     ];
   };
 
